@@ -55,7 +55,7 @@ def load_data():
         df['검색주소'] = df['시군구'].fillna('') + ' ' + df['번지'].fillna('')
 
     # 테스트를 위해 상위 100개만 먼저 추출 (나중에 df 전체로 바꾸세요)
-    target_df = df
+    target_df = df.iloc[4841:]
     print(f"2. 총 {len(target_df)}건의 좌표 변환 및 DB 저장을 시작합니다...")
 
     session = SessionLocal()
